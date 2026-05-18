@@ -7,7 +7,19 @@
 			<durationMs></durationMs>
 			<generatedOn></generatedOn>
 		</info>
-	</metadata><rect width="100%" height="100%" fill="#0d1117"/><text x="10" y="10" text-anchor="middle" font-size="10" fill="#8b949e">mei</text><text x="32" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="54" y="10" text-anchor="middle" font-size="10" fill="#8b949e">jun</text><text x="76" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="164" y="10" text-anchor="middle" font-size="10" fill="#8b949e">jul</text><text x="186" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="252" y="10" text-anchor="middle" font-size="10" fill="#8b949e">aug</text><text x="274" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="362" y="10" text-anchor="middle" font-size="10" fill="#8b949e">sep</text><text x="384" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="450" y="10" text-anchor="middle" font-size="10" fill="#8b949e">okt</text><text x="472" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="538" y="10" text-anchor="middle" font-size="10" fill="#8b949e">nov</text><text x="560" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="648" y="10" text-anchor="middle" font-size="10" fill="#8b949e">dec</text><text x="670" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="736" y="10" text-anchor="middle" font-size="10" fill="#8b949e">jan</text><text x="758" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="824" y="10" text-anchor="middle" font-size="10" fill="#8b949e">feb</text><text x="846" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="912" y="10" text-anchor="middle" font-size="10" fill="#8b949e">mrt</text><text x="934" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="1022" y="10" text-anchor="middle" font-size="10" fill="#8b949e">apr</text><text x="1044" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><text x="1110" y="10" text-anchor="middle" font-size="10" fill="#8b949e">mei</text><text x="1132" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text><rect id="c-0-0" x="0" y="15" width="20" height="20" rx="3" fill="#161b22">
+	<text x="10" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="54" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="164" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="252" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="362" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="450" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="538" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="648" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="736" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="824" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="912" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="1022" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
+<text x="1110" y="10" text-anchor="middle" font-size="10" fill="#8b949e"></text>
 				<animate attributeName="fill" calcMode="discrete" dur="123300ms" repeatCount="indefinite"
 					values="#161b22;#161b22" keyTimes="0;1"/>
 			</rect><rect id="c-0-1" x="0" y="37" width="20" height="20" rx="3" fill="#161b22">
